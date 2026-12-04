@@ -4,8 +4,8 @@ Created & Maintained By
 
 Pranashis Acharjee
 
-Department of Fisheries and Marine Science
-18th Batch
+Department of Fisheries and Marine Science,
+18th Batch,
 Noakhali Science & Technology University (NSTU)
 
 ---
