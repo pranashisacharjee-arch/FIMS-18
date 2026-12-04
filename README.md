@@ -1,4 +1,4 @@
-**FIMS-18 Study Materials**
+FIMS-18 Study Materials
 
 **Created & Maintained By:**
 
